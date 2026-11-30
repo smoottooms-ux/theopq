@@ -22,6 +22,7 @@ a{color:#0b61d6}.muted{color:#555;font-size:.9rem}
 <ul>
 <li><strong>Contact details</strong> you provide: name, phone number, email, business name.</li>
 <li><strong>Communications</strong>: calls, voicemails, and text messages you exchange with our numbers, including message content and timestamps.</li>
+<li><strong>Call recordings &amp; transcripts</strong>: when our AI receptionist answers or places a call, the call audio is recorded and transcribed so you can review who called, what was said, and whether it was booked. Callers are given an audio disclosure that the call may be recorded.</li>
 <li><strong>Usage data</strong>: basic technical logs needed to deliver and secure the service.</li>
 </ul>
 
@@ -53,8 +54,12 @@ a{color:#0b61d6}.muted{color:#555;font-size:.9rem}
 </ul>
 <p><strong>Storage &amp; revocation:</strong> OAuth tokens are stored encrypted and used only to perform actions you authorize. You may disconnect your Google account at any time from TownSquare Settings, or revoke access directly at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. On disconnect we delete the associated tokens and cached message data.</p>
 
+<h2 id="call-recordings">Call Recordings, Transcripts &amp; Where Data Lives</h2>
+<p>Our AI receptionist is powered by trusted sub-processors. Call audio and real-time voice processing are handled by our telephony and voice-AI providers (<strong>Vapi</strong> and the underlying telecom carrier, e.g. Twilio); recordings and transcripts are then stored in our application database (hosted with <strong>Neon</strong> and <strong>Vercel</strong> in the United States) and surfaced to the business owner inside TownSquare. Payment data is handled by <strong>Stripe</strong>; we never store full card numbers. Each of these providers processes data only on our behalf, under contract, to deliver the service.</p>
+<p>Access to a business's call recordings, transcripts, and customer data is restricted to that business's own authorized users. Data is logically isolated per business so that one customer cannot access another customer's data. See our <a href="/dpa.html">Data Processing Agreement</a> for sub-processor details and our <a href="/retention.html">Retention Policy</a> for how long we keep each data type.</p>
+
 <h2>Data Retention</h2>
-<p>We retain communications and contact data for as long as needed to provide the service and meet legal, tax, and compliance obligations, then delete or anonymize it.</p>
+<p>We retain communications, call recordings, transcripts, and contact data for as long as needed to provide the service and meet legal, tax, and compliance obligations, then delete or anonymize it. You can request earlier deletion at any time (see Your Choices). Full details are in our <a href="/retention.html">Retention Policy</a>.</p>
 
 <h2>Your Choices</h2>
 <ul>
